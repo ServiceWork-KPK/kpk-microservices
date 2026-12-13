@@ -2,6 +2,14 @@
 
 Три приложения Spring Boot 4.0.8 на Java 21. Auth использует БД `auth_db`, Courses — `courses_db`, Payment — `payment_db`. В Docker Compose входящий трафик маршрутизирует Nginx. Код сервисов расположен в отдельных папках и собирается независимо.
 
+## Документация
+Вся проектная документация находится в папке [`docs/`](docs/):
+- [Архитектурный план](docs/Архитектурный%20план.pdf) 
+- [Описание Auth & Users Service](docs/auth-service-explanation.docx)
+- [Описание Courses & Learning Service](docs/courses-service-explanation.docx)
+- [Описание Payment Service](docs/payment-service-explanation.docx)
+- [Фронтенд и развертывание (Docker)](docs/frontend-and-deployment-explanation.docx)
+
 ## Запуск в браузере
 
 ### Windows с Docker Desktop
