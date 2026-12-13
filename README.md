@@ -5,10 +5,10 @@
 ## Документация
 Вся проектная документация находится в папке [`docs/`](docs/):
 - [Архитектурный план](docs/Архитектурный%20план.pdf) 
-- [Описание Auth & Users Service](docs/auth-service-explanation.docx)
-- [Описание Courses & Learning Service](docs/courses-service-explanation.docx)
-- [Описание Payment Service](docs/payment-service-explanation.docx)
-- [Фронтенд и развертывание (Docker)](docs/frontend-and-deployment-explanation.docx)
+- [Описание Auth & Users Service](docs/auth-service-explanation.doc)
+- [Описание Courses & Learning Service](docs/courses-service-explanation.doc)
+- [Описание Payment Service](docs/payment-service-explanation.doc)
+- [Фронтенд и развертывание (Docker)](docs/frontend-and-deployment-explanation.doc)
 
 ## Запуск в браузере
 
