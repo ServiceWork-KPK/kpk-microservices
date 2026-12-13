@@ -1,0 +1,4 @@
+services:
+  auth:
+    environment:
+      SPRING_MAIL_SSL_ENABLED: "true"

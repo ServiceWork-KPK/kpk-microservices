@@ -1,0 +1,25 @@
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+    <springProperty name="serviceFile" source="logging.file.name" defaultValue="./logs/service.log"/>
+    <include resource="org/springframework/boot/logging/logback/console-appender.xml"/>
+    <appender name="SERVICE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${serviceFile}</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${serviceFile}.%d{yyyy-MM-dd}.gz</fileNamePattern>
+            <maxHistory>90</maxHistory>
+            <cleanHistoryOnStart>true</cleanHistoryOnStart>
+        </rollingPolicy>
+        <encoder><pattern>%d %-5level %logger - %msg%n</pattern></encoder>
+    </appender>
+    <appender name="INTEGRATION" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${serviceFile}.integration</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${serviceFile}.integration.%d{yyyy-MM-dd}.gz</fileNamePattern>
+            <maxHistory>30</maxHistory>
+            <cleanHistoryOnStart>true</cleanHistoryOnStart>
+        </rollingPolicy>
+        <encoder><pattern>%d %-5level %logger - %msg%n</pattern></encoder>
+    </appender>
+    <logger name="integration" level="INFO" additivity="false"><appender-ref ref="INTEGRATION"/></logger>
+    <root level="INFO"><appender-ref ref="CONSOLE"/><appender-ref ref="SERVICE"/></root>
+</configuration>
